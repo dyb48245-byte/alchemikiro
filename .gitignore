@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+
+# Editor & OS
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IMPORTANT: .kiro directory is intentionally tracked for Kiroween 2026 submission compliance

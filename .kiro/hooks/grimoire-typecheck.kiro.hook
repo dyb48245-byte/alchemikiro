@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "name": "Baroque Grimoire TypeScript & Style Guard",
+  "description": "Runs TypeScript verification and reminds the agent to preserve Baroque palette tokens and WebGL disposal standards whenever React components are edited.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "src/**/*.ts",
+      "src/**/*.tsx"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Verify that the edited TypeScript/React file compiles cleanly under strict mode, releases any allocated Three.js or DOM resources on unmount, and adheres to the #09080d / #17131e / #d4af37 Baroque Grimoire palette defined in .kiro/steering/baroque-alchemy-ui.md."
+  }
+}
