@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "When a .tsx file is edited, run TypeScript check",
+      "trigger": "PostFileSave",
+      "action": {
+        "type": "command",
+        "command": "When a .tsx file is edited, run TypeScript check"
+      },
+      "enabled": true
+    }
+  ]
+}
